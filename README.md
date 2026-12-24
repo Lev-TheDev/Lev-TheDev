@@ -1,12 +1,12 @@
-### Hey there! My name is Jhonathan! 👋
+### Olá! Meu nome é Jhonathan! 👋
+
+- 🔭 Desenvolvedor Back-end Java em transição de carreira, construindo APIs REST com Spring Boot.
+- 🌱 Graduando em Análise e Desenvolvimento de Sistemas (conclusão em 2027); aprofundando Java, Spring, SQL e microsserviços.
+- 👯 Aberto a colaborar em projetos back-end, voluntariado em tecnologia e open source.
+- 💬 Pergunte-me sobre Java, Spring Boot, APIs REST, JDBC, MySQL e PostgreSQL.
+- 📫 LinkedIn: https://www.linkedin.com/in/jhonathan-roger-levino
 
 [![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=fff&size=35&center=true&vCenter=true&width=1000&lines=Welcome+to+my+GitHub+profile!+:%29)](https://git.io/typing-svg)
-
-
-- 🔭 I’m working on JAVA back-end projects.
-- 🌱 Currently learning JAVA language and recently learning Python and Front-End with JavaScript/React.
-- 👯 Willing to collaborate on back-end and cybersecurity area projects.
-- 🤔 And looking for help with learning advanced back-end and cybersecurity content.
 
 <br>
 
